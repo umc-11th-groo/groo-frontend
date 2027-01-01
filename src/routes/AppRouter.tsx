@@ -1,6 +1,6 @@
 import { Route, Routes } from 'react-router'
-import HomePage from '../pages/HomePage'
-import NotFoundPage from '../pages/NotFoundPage'
+import HomePage from '@/pages/HomePage'
+import NotFoundPage from '@/pages/NotFoundPage'
 
 function AppRouter() {
   return (
